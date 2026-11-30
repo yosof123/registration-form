@@ -47,7 +47,7 @@
             <legend>Contact Information</legend>
 
             <label for="phone">Phone:</label>
-            <input type="tel" id="phone" name="phone" value="059-862-5882" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 059-123-4567" required>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 059-123-4567" required>
             <br><br>
 
             <label for="address">Address:</label>
